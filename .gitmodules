@@ -1,0 +1,6 @@
+[submodule "aliza/themes/rusty-poison"]
+	path = aliza/themes/rusty-poison
+	url = https://github.com/RustyDaemon/rusty-poison.git
+[submodule "aliza/themes/hugo-bearcub"]
+	path = aliza/themes/hugo-bearcub
+	url = https://github.com/clente/hugo-bearcub

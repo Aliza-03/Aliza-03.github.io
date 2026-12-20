@@ -1,0 +1,4 @@
+baseURL = 'https://Aliza-03.github.io'
+locale = 'en-us'
+title = 'Aliza'
+theme = "hugo-bearcub"

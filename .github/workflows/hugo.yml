@@ -41,7 +41,7 @@ jobs:
 
       - name: Build
         run: |
-          hugo build \
+          hugo build aliza\
             --gc \
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"

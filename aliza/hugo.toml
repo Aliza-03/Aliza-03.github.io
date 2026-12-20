@@ -1,4 +1,4 @@
 baseURL = 'https://aliza-03.github.io/'
 locale = 'en-us'
 title = 'Aliza'
-theme = "hugo-bearcub"
+theme = "hugo-blog-awesome"

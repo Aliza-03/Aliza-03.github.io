@@ -4,3 +4,6 @@
 [submodule "aliza/themes/hugo-bearcub"]
 	path = aliza/themes/hugo-bearcub
 	url = https://github.com/clente/hugo-bearcub
+[submodule "aliza/themes/hugo-blog-awesome"]
+	path = aliza/themes/hugo-blog-awesome
+	url = https://github.com/hugo-sid/hugo-blog-awesome.git

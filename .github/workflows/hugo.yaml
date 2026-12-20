@@ -41,6 +41,7 @@ jobs:
 
       - name: Build
         run: |
+          cd aliza
           hugo build \
             --gc \
             --minify \
